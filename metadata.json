@@ -1,0 +1,6 @@
+{
+  "name": "ระบบคลังเอกสาร โรงเรียนบ้านห้วยมุ่น",
+  "description": "ระบบจัดเก็บและแบ่งปันไฟล์เอกสารของโรงเรียนบ้านห้วยมุ่น แยกตามงานวิชาการ งานงบประมาณ งานบุคคล งานบริหารทั่วไป และงานธุรการ เชื่อมต่อกับ Google Drive",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

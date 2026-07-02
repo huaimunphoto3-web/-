@@ -1,0 +1,86 @@
+{
+  "collections": {
+    "users": {
+      "documents": {
+        "admin": {
+          "fields": {
+            "name": { "stringValue": "ผู้ดูแลระบบ (Admin)" },
+            "username": { "stringValue": "admin" },
+            "password": { "stringValue": "Huaimun1234" },
+            "role": { "stringValue": "admin" },
+            "department": { "stringValue": "ทั้งหมด" },
+            "createdAt": { "timestampValue": "2026-07-01T12:00:00Z" }
+          }
+        },
+        "academic_user": {
+          "fields": {
+            "name": { "stringValue": "ครูสมศรี วิชาการ" },
+            "username": { "stringValue": "academic" },
+            "password": { "stringValue": "123456" },
+            "role": { "stringValue": "teacher" },
+            "department": { "stringValue": "งานวิชาการ" },
+            "createdAt": { "timestampValue": "2026-07-01T12:00:00Z" }
+          }
+        },
+        "budget_user": {
+          "fields": {
+            "name": { "stringValue": "ครูประหยัด งบประมาณ" },
+            "username": { "stringValue": "budget" },
+            "password": { "stringValue": "123456" },
+            "role": { "stringValue": "teacher" },
+            "department": { "stringValue": "งานงบประมาณ" },
+            "createdAt": { "timestampValue": "2026-07-01T12:00:00Z" }
+          }
+        },
+        "personnel_user": {
+          "fields": {
+            "name": { "stringValue": "ครูสมชาย บุคคล" },
+            "username": { "stringValue": "personnel" },
+            "password": { "stringValue": "123456" },
+            "role": { "stringValue": "teacher" },
+            "department": { "stringValue": "งานบุคคล" },
+            "createdAt": { "timestampValue": "2026-07-01T12:00:00Z" }
+          }
+        },
+        "general_user": {
+          "fields": {
+            "name": { "stringValue": "ครูอำนวย บริหารทั่วไป" },
+            "username": { "stringValue": "general" },
+            "password": { "stringValue": "123456" },
+            "role": { "stringValue": "teacher" },
+            "department": { "stringValue": "งานบริหารทั่วไป" },
+            "createdAt": { "timestampValue": "2026-07-01T12:00:00Z" }
+          }
+        },
+        "clerical_user": {
+          "fields": {
+            "name": { "stringValue": "ครูประณีต ธุรการ" },
+            "username": { "stringValue": "clerical" },
+            "password": { "stringValue": "123456" },
+            "role": { "stringValue": "teacher" },
+            "department": { "stringValue": "งานธุรการ" },
+            "createdAt": { "timestampValue": "2026-07-01T12:00:00Z" }
+          }
+        }
+      }
+    },
+    "documents": {
+      "documents": {
+        "sample_doc_1": {
+          "fields": {
+            "fileName": { "stringValue": "คู่มือการใช้งานระบบคลังเอกสาร.pdf" },
+            "fileSize": { "integerValue": "102400" },
+            "fileType": { "stringValue": "application/pdf" },
+            "fileUrl": { "stringValue": "" },
+            "googleDriveUrl": { "stringValue": "https://drive.google.com/drive/folders/1zTGB-0OFuZNmddiRxIZBuMcghilOHfTD?usp=sharing" },
+            "department": { "stringValue": "งานบริหารทั่วไป" },
+            "uploadedBy": { "stringValue": "ผู้ดูแลระบบ (Admin)" },
+            "uploaderId": { "stringValue": "admin" },
+            "notes": { "stringValue": "คู่มือแนะนำการอัปโหลดไฟล์และการแชร์ลิงก์ภายในโรงเรียนบ้านห้วยมุ่น" },
+            "createdAt": { "timestampValue": "2026-07-01T12:00:00Z" }
+          }
+        }
+      }
+    }
+  }
+}
